@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptingHubs/sendo/refs/heads/main/mm2onyxhubkeylessmain.txt"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptingHubs/sendo/refs/heads/main/mm2onyxhubscript.txt"))()
