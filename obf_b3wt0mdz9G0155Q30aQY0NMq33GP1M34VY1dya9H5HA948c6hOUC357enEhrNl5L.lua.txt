@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptingHubs/HiddenScripts/refs/heads/main/obf_554h0S3Uuu67xY6vc563z22mj99862PLUqM8wMx23b2Q6AD5Uto95B2JSzaGeWaq.lua.txt"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptingHubs/HiddenScripts/refs/heads/main/paosoakkw.txt"))()
